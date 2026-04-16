@@ -15,7 +15,7 @@ grep -q '/swapfile' /etc/fstab || echo '/swapfile none swap sw 0 0' >> /etc/fsta
 # 2. 安装基础底层依赖
 echo "[*] 正在安装底层依赖包..."
 apt update -y && apt install -y tmux git curl wget build-essential python3 python3-pip unzip ufw
-
+apt update -y && apt install -y tmux git curl wget build-essential python3 python3-pip unzip ufw nmap
 # 3. 部署 Go 武器引擎
 echo "[*] 正在安装 Go 语言环境..."
 wget -q https://go.dev/dl/go1.21.6.linux-amd64.tar.gz
